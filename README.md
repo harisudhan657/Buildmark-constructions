@@ -79,3 +79,4 @@ Since this project consists strictly of static files, you can deploy it instantl
 
 ## 📝 License
 Built specifically as a customizable template. Feel free to modify, extend, and deploy for commercial or personal projects!
+# Buildmark-constructions
